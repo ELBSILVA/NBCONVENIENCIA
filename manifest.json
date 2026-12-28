@@ -1,0 +1,14 @@
+{
+  "name": "Conveniência NB",
+  "short_name": "Conveniência NB",
+  "description": "Controle de comandas da conveniência",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f1115",
+  "theme_color": "#ff7a1a",
+  "icons": [
+    { "src": "4%20IN%201%20-%20CDR22%20nb.png", "sizes": "597x493", "type": "image/png", "purpose": "any" }
+  ]
+}
